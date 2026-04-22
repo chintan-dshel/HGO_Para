@@ -1,0 +1,54 @@
+cff-version: "1.2.0"
+message: "If you use this software or data, please cite it as below."
+type: software
+title: "Identifiability of Holzapfel-Gasser-Ogden Constitutive Parameters from Uniaxial Tensile Testing of Mouse Tail Tendon Fascicles"
+abstract: >
+  Code, data, and results for a systematic identifiability study of the
+  Holzapfel-Gasser-Ogden (HGO) hyperelastic constitutive model applied to
+  mouse tail tendon fascicles. Includes Sobol global sensitivity analysis,
+  1500-run parameter recovery experiments, profile likelihood confidence
+  intervals on 183 Goh et al. (2018) specimens, and OpenRadioss finite element
+  verification. Primary finding: the matrix stiffness parameter c is
+  structurally non-identifiable from uniaxial tension alone in the
+  physiologically relevant strain range.
+authors:
+  - family-names: "[YOUR SURNAME]"
+    given-names: "[YOUR GIVEN NAME]"
+    affiliation: "[YOUR INSTITUTION]"
+    orcid: "https://orcid.org/[YOUR ORCID]"
+version: "1.0.0"
+date-released: "2026-04-22"
+license: CC-BY-4.0
+repository-code: "https://github.com/chintan-dshel/HGO_Para"
+keywords:
+  - tendon mechanics
+  - Holzapfel-Gasser-Ogden model
+  - hyperelastic constitutive model
+  - parameter identifiability
+  - structural non-identifiability
+  - profile likelihood
+  - Sobol sensitivity analysis
+  - mouse tail tendon fascicle
+  - uniaxial tension
+  - soft tissue mechanics
+  - OpenRadioss
+  - finite element verification
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.XXXXXXX"
+    description: "Zenodo DOI for v1.0.0 (update after first release)"
+references:
+  - type: article
+    title: "Ageing changes in the mechanical properties of mouse tail tendon fascicles"
+    authors:
+      - family-names: Goh
+        given-names: Kheng-Lim
+      - family-names: Meakin
+        given-names: Judith R.
+      - family-names: Hukins
+        given-names: David W. L.
+    journal: Scientific Data
+    volume: 5
+    pages: "180140"
+    year: 2018
+    doi: 10.1038/sdata.2018.140

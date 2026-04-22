@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing
+.pytest_cache/
+.tox/
+htmlcov/
+.coverage
+coverage.xml
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Intermediate / scratch files
+*.tmp
+*.bak
+*~
+scratch/
+tmp/
+
+# OpenRadioss solver output (large, platform-specific)
+*.rad
+*T01
+*D01
+*_0001.rad
+*_0000.rad
+*.h3d
+
+# Large intermediate data (only final results are committed)
+data/synthetic/*.csv
+
+# Compiled documents (add paper.pdf manually when ready)
+# paper/paper.pdf

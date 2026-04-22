@@ -1,0 +1,37 @@
+{
+  "title": "Identifiability of Holzapfel-Gasser-Ogden Constitutive Parameters from Uniaxial Tensile Testing of Mouse Tail Tendon Fascicles",
+  "description": "<p>Code, data, and results for a systematic identifiability study of the Holzapfel-Gasser-Ogden (HGO) hyperelastic constitutive model applied to mouse tail tendon fascicles.</p><p><strong>Contents:</strong> Python source code for all analysis stages (Sobol global sensitivity, parameter recovery, profile likelihood, OpenRadioss FE verification, figure generation); 183-specimen subset of Goh et al. (2018) mouse tail tendon data (CC BY 4.0); computed results including Sobol indices, 1500-run recovery experiments, profile likelihood confidence intervals for 16 specimens; all 9 publication figures (PNG and PDF).</p><p><strong>Primary finding:</strong> The matrix stiffness parameter <em>c</em> is structurally non-identifiable from uniaxial tensile data alone in the 0&ndash;4% strain range. A diagonal ridge in (log c, log k<sub>1</sub>) parameter space means many parameter combinations produce statistically indistinguishable fits. Profile likelihood confidence intervals confirm unbounded c in ~75% of Goh 2018 specimens.</p><p><strong>Reproduce all results</strong> (excluding OpenRadioss FE runs): <code>conda env create -f environment.yml &amp;&amp; python code/reproduce_all.py</code></p>",
+  "creators": [
+    {
+      "name": "[YOUR SURNAME], [YOUR GIVEN NAME]",
+      "affiliation": "[YOUR INSTITUTION]",
+      "orcid": "[YOUR ORCID]"
+    }
+  ],
+  "keywords": [
+    "tendon mechanics",
+    "Holzapfel-Gasser-Ogden model",
+    "hyperelastic constitutive model",
+    "parameter identifiability",
+    "structural non-identifiability",
+    "profile likelihood",
+    "Sobol sensitivity analysis",
+    "mouse tail tendon fascicle",
+    "uniaxial tension",
+    "soft tissue mechanics",
+    "OpenRadioss",
+    "finite element verification"
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "scheme": "doi",
+      "identifier": "10.6084/m9.figshare.5640664.v2",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "This deposit includes a 183-specimen subset of Goh et al. (2018), redistributed under CC BY 4.0 with attribution. The full 269-specimen dataset is available at https://doi.org/10.6084/m9.figshare.5640664.v2. OpenRadioss (open-source FE solver) is required only for Stage 10E verification; pre-computed results are included. All other stages run with standard Python scientific libraries (see requirements.txt)."
+}
