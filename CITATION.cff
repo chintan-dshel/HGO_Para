@@ -35,7 +35,7 @@ keywords:
   - finite element verification
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.XXXXXXX"
+    value: "10.5281/zenodo.19700965"
     description: "Zenodo DOI for v1.0.0 (update after first release)"
 references:
   - type: article
