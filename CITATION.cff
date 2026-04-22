@@ -12,9 +12,9 @@ abstract: >
   structurally non-identifiable from uniaxial tension alone in the
   physiologically relevant strain range.
 authors:
-  - family-names: "[YOUR SURNAME]"
-    given-names: "[YOUR GIVEN NAME]"
-    affiliation: "[YOUR INSTITUTION]"
+  - family-names: "Shelat"
+    given-names: "Chintan"
+    affiliation: "Independent Researcher"
     orcid: "https://orcid.org/[YOUR ORCID]"
 version: "1.0.0"
 date-released: "2026-04-22"
