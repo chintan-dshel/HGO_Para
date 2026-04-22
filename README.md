@@ -1,11 +1,9 @@
 # Identifiability of Holzapfel-Gasser-Ogden Constitutive Parameters from Uniaxial Tensile Testing of Mouse Tail Tendon Fascicles
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19700965.svg)](https://doi.org/10.5281/zenodo.19700965)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://python.org)
 [![Made with Claude](https://img.shields.io/badge/Made%20with-Claude-orange.svg)](https://claude.ai)
-
-> **Note:** Replace `10.5281/zenodo.XXXXXXX` with your actual Zenodo DOI after the first release (see [`docs/zenodo_setup_instructions.md`](docs/zenodo_setup_instructions.md)).
 
 ---
 
